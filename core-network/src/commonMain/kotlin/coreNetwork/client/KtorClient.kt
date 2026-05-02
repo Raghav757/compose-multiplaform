@@ -34,7 +34,7 @@ object KtorClient {
 
             url {
                 protocol = URLProtocol.HTTP // ✅ Use HTTP, not HTTPS
-                host = "192.168.1.6" // run this in terminal ifconfig | grep inet
+                host = "192.168.1.33" // run this in terminal ifconfig | grep inet
                 port = 8080
                 contentType(ContentType.Application.Json)
                 accept(ContentType.Application.Json)
